@@ -1,24 +1,24 @@
 # Mehmet Emir Zeyrek
 
-Ich studiere Informatik (B.Sc.) an der Technischen Universität Darmstadt und entwickle Webanwendungen und Automatisierungen.
+I study Computer Science (B.Sc.) at the Technical University of Darmstadt and build web applications and automation.
 
 ## Software
 
-| Projekt | Worum es geht | Technik |
+| Project | What it does | Technologies |
 |---|---|---|
-| [E-Rechnung lesen und prüfen](https://github.com/zeyrekemir/e-rechnung-leser) | Macht XRechnung und ZUGFeRD lesbar und findet Fehler. [Im Browser ausprobieren](https://zeyrekemir.github.io/e-rechnung-leser/) | TypeScript, React |
-| [Webhook-Zusteller](https://github.com/zeyrekemir/webhook-zusteller) | Meldet Ereignisse zuverlässig an andere Systeme, auch nach einem Absturz | TypeScript, Node.js, SQLite, Docker |
-| [KV-Speicher](https://github.com/zeyrekemir/kv-speicher) | Kleine Datenbank-Engine ohne fremde Bibliotheken | Java |
-| [Werkslage](https://github.com/zeyrekemir/werkslage) | Nachweise, Fristen und E-Rechnungen für Unternehmen mit mehreren Standorten (Quelltext nicht öffentlich) | Node.js, SQLite, Docker |
-| [PEARL Robot Hub](https://github.com/zeyrekemir/PEARL-Robot-Hub-Wireframe) | Teamprojekt: Roboterverwaltung für ein Labor der TU Darmstadt (Wireframe) | HTML; Hauptprojekt mit React, TypeScript, FastAPI |
+| [E-Invoice Reader](https://github.com/zeyrekemir/e-rechnung-leser) | Makes German e-invoices (XRechnung and ZUGFeRD) readable and finds errors. [Try it in the browser](https://zeyrekemir.github.io/e-rechnung-leser/) | TypeScript, React |
+| [Webhook Service](https://github.com/zeyrekemir/webhook-zusteller) | Reports events reliably to other systems, even after a crash | TypeScript, Node.js, SQLite, Docker |
+| [KV Store](https://github.com/zeyrekemir/kv-speicher) | Small database engine without external libraries | Java |
+| [Werkslage](https://github.com/zeyrekemir/werkslage) | Records, deadlines and e-invoices for companies with several sites (source code not public) | Node.js, SQLite, Docker |
+| [PEARL Robot Hub](https://github.com/zeyrekemir/PEARL-Robot-Hub-Wireframe) | Team project: robot management for a lab at TU Darmstadt (wireframe) | HTML; main project with React, TypeScript, FastAPI |
 
-## Automatisierte Videoproduktion
+## Automated video production
 
-| Projekt | Worum es geht | Technik |
+| Project | What it does | Technologies |
 |---|---|---|
-| [Dokumentationen aus Polizeiaufnahmen](https://github.com/zeyrekemir/documentary-video-production) | Eigener YouTube-Kanal, rund 58.500 Aufrufe seit November 2026, Videos mit eigenem Python-Programm erzeugt | Python, FFmpeg, Blender |
-| [Englische Ausgabe](https://github.com/zeyrekemir/english-documentary-edition) | Automatische Umstellung der Dokumentationen auf Englisch, im Aufbau | Python, FFmpeg, Blender |
-| [Dokumentationen aus Archiven](https://github.com/zeyrekemir/archive-documentaries) | Englischsprachige Dokumentationen aus freigegebenen Akten | JavaScript, Chrome, FFmpeg |
-| [Geschichtsvideos mit 3D-Karten](https://github.com/zeyrekemir/history-videos-3d-maps) | Geschichtsvideos in 4K, automatisch erzeugt aus Text und Geodaten | Python, Blender, FFmpeg |
+| [Documentaries from police footage](https://github.com/zeyrekemir/documentary-video-production) | My own YouTube channel, around 58,500 views since November 2026, videos produced with my own Python software | Python, FFmpeg, Blender |
+| [English edition](https://github.com/zeyrekemir/english-documentary-edition) | Automatic conversion of the documentaries into English, just started | Python, FFmpeg, Blender |
+| [Documentaries from archives](https://github.com/zeyrekemir/archive-documentaries) | English documentaries based on released files | JavaScript, Chrome, FFmpeg |
+| [History videos with 3D maps](https://github.com/zeyrekemir/history-videos-3d-maps) | History videos in 4K, generated automatically from text and geodata | Python, Blender, FFmpeg |
 
-**Sprachen:** Türkisch, Deutsch, Englisch
+**Languages:** Turkish, German, English
