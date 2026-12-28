@@ -6,9 +6,9 @@ I study Computer Science (B.Sc.) at the Technical University of Darmstadt and bu
 
 | Project | What it does | Technologies |
 |---|---|---|
-| [E-Invoice Reader](https://github.com/zeyrekemir/e-rechnung-leser) | Makes German e-invoices (XRechnung and ZUGFeRD) readable and finds errors. [Try it in the browser](https://zeyrekemir.github.io/e-rechnung-leser/) | TypeScript, React |
-| [Webhook Service](https://github.com/zeyrekemir/webhook-zusteller) | Reports events reliably to other systems, even after a crash | TypeScript, Node.js, SQLite, Docker |
-| [KV Store](https://github.com/zeyrekemir/kv-speicher) | Small database engine without external libraries | Java |
+| [E-Invoice Reader](https://github.com/zeyrekemir/e-invoice-reader) | Makes German e-invoices (XRechnung and ZUGFeRD) readable and finds errors. [Try it in the browser](https://zeyrekemir.github.io/e-invoice-reader/) | TypeScript, React |
+| [Webhook Service](https://github.com/zeyrekemir/webhook-service) | Reports events reliably to other systems, even after a crash | TypeScript, Node.js, SQLite, Docker |
+| [KV Store](https://github.com/zeyrekemir/kv-store) | Small database engine without external libraries | Java |
 | [Werkslage](https://github.com/zeyrekemir/werkslage) | Records, deadlines and e-invoices for companies with several sites (source code not public) | Node.js, SQLite, Docker |
 | [PEARL Robot Hub](https://github.com/zeyrekemir/PEARL-Robot-Hub-Wireframe) | Team project: robot management for a lab at TU Darmstadt (wireframe) | HTML; main project with React, TypeScript, FastAPI |
 
